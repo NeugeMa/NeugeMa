@@ -11,7 +11,7 @@ Software Engineer at [Integration Consulting](https://integrationconsulting.com/
 About 'how am I', company's, projects, skills
 
 **[SAST Platform: Static Security Analysis for Java Repositories](https://github.com/NeugeMa/plataforma-sast)** ·
-Built a SAST platform that analyzes Java code from public GitHub repositories without executing it. It combines deterministic AST-based rules, taint tracing, and advisory insights from a local LLM (Ollama). The system uses an asynchronous architecture with RabbitMQ, PostgreSQL (outbox pattern), and background workers, and degrades gracefully if the AI is unavailable.
+Built a SAST platform that analyzes Java code from public GitHub repositories without executing it.
 
 ## Skills
 
