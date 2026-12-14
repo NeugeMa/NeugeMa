@@ -1,11 +1,14 @@
 ## Hey, I'm Ma <3
 
-Software Engineer at [Integration Consulting](https://integrationconsulting.com/en/) · Software Engineering student at [FIAP](https://www.fiap.com.br)
+Software Engineer at [Itaú Unibanco](https://www.itau.com.br/) · Software Engineering student at [FIAP](https://www.fiap.com.br)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neugema/)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://collection-of-me.vercel.app/)
 
 ## Featured Projects
+
+**[hoodi]([https://collection-of-me.vercel.app/](https://github.com/NeugeMa/hoodi))** ·
+Your "tamagotchi" about security
 
 **[collection-of-me](https://collection-of-me.vercel.app/)** ·
 About 'how am I', company's, projects, skills
