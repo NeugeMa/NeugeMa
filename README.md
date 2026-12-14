@@ -7,7 +7,7 @@ Software Engineer at [Itaú Unibanco](https://www.itau.com.br/) · Software Engi
 
 ## Featured Projects
 
-**[hoodi]([https://collection-of-me.vercel.app/](https://github.com/NeugeMa/hoodi))** ·
+**[hoodi](https://github.com/NeugeMa/hoodi)** ·
 Your "tamagotchi" about security
 
 **[collection-of-me](https://collection-of-me.vercel.app/)** ·
